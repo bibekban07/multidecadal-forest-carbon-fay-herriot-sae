@@ -2,7 +2,7 @@
 
 Reproducible analysis code and outputs for:
 > **Integrating Spaceborne LiDAR, Harmonized Landsat, and Multi-Temporal Fay-Herriot Small Area Estimation to Quantify Multidecadal Carbon Dynamics Across Fragmented Temperate Hardwood Forests**  
-> Bibek Ban, Guangxing Wang, and Jonathan W.F. Remo (Southern Illinois University Carbondale)
+> Bibek Ban, Guangxing Wang, John W. Groninger and Jonathan W.F. Remo (Southern Illinois University Carbondale)
 
 ## Structure
 - `data/`: Pre-processed input tables and `Hexagon_Domains_UTM16N.shp`
