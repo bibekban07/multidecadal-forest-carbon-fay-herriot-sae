@@ -1,0 +1,16 @@
+.Rhistory
+.RData
+.RDataTmp*
+.Rproj.user/
+*.Rproj
+.idea/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+Scripts/venv/
+Data/FIA_DATA/*.csv
+Data/FIA_DATA/*.CSV
+Data/FIA_DATA/*.zip
+results/
